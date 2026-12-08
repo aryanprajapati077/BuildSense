@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3
+backend/media/
+backend/staticfiles/
+node_modules/
+frontend/dist/
+.DS_Store
+.vscode/
+
+# local tooling
+.claude/
+skills-lock.json
+*.log
